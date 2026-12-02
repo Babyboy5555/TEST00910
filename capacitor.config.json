@@ -1,0 +1,10 @@
+{
+  "appId": "com.ohmmongkhon.modifycar3d",
+  "appName": "ModifyCar3D",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#171a21",
+    "limitsNavigationsToAppBoundDomains": false
+  }
+}
